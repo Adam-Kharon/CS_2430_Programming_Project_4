@@ -191,7 +191,7 @@ classDiagram
     CardDeck --> DeckType : typed by
     Card --> DeckType : belongs to
     Card --> CardAction : executes
-    Player o-- Card : holds GOOJF cards
+    Player o-- Card : holds cards
     SimulationSnapshot --> JailStrategy : records
     ReportGenerator ..> SimulationSnapshot : analyzes
     ReportGenerator ..> Board : reads square names
