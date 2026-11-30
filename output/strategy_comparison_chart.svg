@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1110" viewBox="0 0 980 1110">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <style>
+    .title { font: bold 18px sans-serif; fill: #111827; }
+    .subtitle { font: 12px sans-serif; fill: #4B5563; }
+    .label { font: 11px sans-serif; fill: #1F2937; }
+    .val { font: 9px monospace; fill: #374151; }
+    .axis { font: 11px sans-serif; fill: #4B5563; }
+  </style>
+  <text x="490" y="30" text-anchor="middle" class="title">Monopoly Square Landing Probabilities (n = 1,000,000 Turns, 10-Run Mean)</text>
+  <text x="490" y="50" text-anchor="middle" class="subtitle">Normalized Landing Percentage: Strategy A (Immediate Exit) vs. Strategy B (Try for Doubles)</text>
+  <rect x="300" y="64" width="14" height="10" fill="#2563EB"/>
+  <text x="320" y="73" class="label">Strategy A (Immediate Exit)</text>
+  <rect x="510" y="64" width="14" height="10" fill="#EA580C"/>
+  <text x="530" y="73" class="label">Strategy B (Try for Doubles)</text>
+  <line x1="230.0" y1="95" x2="230.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="230.0" y="1075" text-anchor="middle" class="axis">0%</text>
+  <line x1="340.0" y1="95" x2="340.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="340.0" y="1075" text-anchor="middle" class="axis">2%</text>
+  <line x1="450.0" y1="95" x2="450.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="450.0" y="1075" text-anchor="middle" class="axis">4%</text>
+  <line x1="560.0" y1="95" x2="560.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="560.0" y="1075" text-anchor="middle" class="axis">6%</text>
+  <line x1="670.0" y1="95" x2="670.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="670.0" y="1075" text-anchor="middle" class="axis">8%</text>
+  <line x1="780.0" y1="95" x2="780.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="780.0" y="1075" text-anchor="middle" class="axis">10%</text>
+  <line x1="890.0" y1="95" x2="890.0" y2="1055" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="890.0" y="1075" text-anchor="middle" class="axis">12%</text>
+  <text x="560" y="1097" text-anchor="middle" class="label">Normalized Landing Probability (%)</text>
+  <text x="222" y="111" text-anchor="end" class="label">00  GO</text>
+  <rect x="230" y="98" width="170.68" height="8" fill="#2563EB"/>
+  <rect x="230" y="108" width="159.83" height="8" fill="#EA580C"/>
+  <text x="405.7" y="110" class="val">A:3.10% B:2.91%</text>
+  <rect x="230" y="119" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="135" text-anchor="end" class="label">01  Mediterranean Avenue</text>
+  <rect x="230" y="122" width="117.19" height="8" fill="#2563EB"/>
+  <rect x="230" y="132" width="109.99" height="8" fill="#EA580C"/>
+  <text x="352.2" y="134" class="val">A:2.13% B:2.00%</text>
+  <text x="222" y="159" text-anchor="end" class="label">02  Community Chest (1)</text>
+  <rect x="230" y="146" width="103.41" height="8" fill="#2563EB"/>
+  <rect x="230" y="156" width="97.30" height="8" fill="#EA580C"/>
+  <text x="338.4" y="158" class="val">A:1.88% B:1.77%</text>
+  <rect x="230" y="167" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="183" text-anchor="end" class="label">03  Baltic Avenue</text>
+  <rect x="230" y="170" width="119.17" height="8" fill="#2563EB"/>
+  <rect x="230" y="180" width="111.67" height="8" fill="#EA580C"/>
+  <text x="354.2" y="182" class="val">A:2.17% B:2.03%</text>
+  <text x="222" y="207" text-anchor="end" class="label">04  Income Tax</text>
+  <rect x="230" y="194" width="127.72" height="8" fill="#2563EB"/>
+  <rect x="230" y="204" width="120.31" height="8" fill="#EA580C"/>
+  <text x="362.7" y="206" class="val">A:2.32% B:2.19%</text>
+  <rect x="230" y="215" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="231" text-anchor="end" class="label">05  Reading Railroad</text>
+  <rect x="230" y="218" width="163.40" height="8" fill="#2563EB"/>
+  <rect x="230" y="228" width="153.83" height="8" fill="#EA580C"/>
+  <text x="398.4" y="230" class="val">A:2.97% B:2.80%</text>
+  <text x="222" y="255" text-anchor="end" class="label">06  Oriental Avenue</text>
+  <rect x="230" y="242" width="124.32" height="8" fill="#2563EB"/>
+  <rect x="230" y="252" width="116.59" height="8" fill="#EA580C"/>
+  <text x="359.3" y="254" class="val">A:2.26% B:2.12%</text>
+  <rect x="230" y="263" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="279" text-anchor="end" class="label">07  Chance (1)</text>
+  <rect x="230" y="266" width="47.15" height="8" fill="#2563EB"/>
+  <rect x="230" y="276" width="43.99" height="8" fill="#EA580C"/>
+  <text x="282.1" y="278" class="val">A:0.86% B:0.80%</text>
+  <text x="222" y="303" text-anchor="end" class="label">08  Vermont Avenue</text>
+  <rect x="230" y="290" width="127.64" height="8" fill="#2563EB"/>
+  <rect x="230" y="300" width="120.31" height="8" fill="#EA580C"/>
+  <text x="362.6" y="302" class="val">A:2.32% B:2.19%</text>
+  <rect x="230" y="311" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="327" text-anchor="end" class="label">09  Connecticut Avenue</text>
+  <rect x="230" y="314" width="126.23" height="8" fill="#2563EB"/>
+  <rect x="230" y="324" width="118.88" height="8" fill="#EA580C"/>
+  <text x="361.2" y="326" class="val">A:2.30% B:2.16%</text>
+  <text x="222" y="351" text-anchor="end" class="label">10  Jail / Just Visiting</text>
+  <rect x="230" y="338" width="342.67" height="8" fill="#2563EB"/>
+  <rect x="230" y="348" width="656.43" height="8" fill="#EA580C"/>
+  <text x="891.4" y="350" class="val">A:6.23% B:11.94%</text>
+  <rect x="230" y="359" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="375" text-anchor="end" class="label">11  St. Charles Place</text>
+  <rect x="230" y="362" width="148.65" height="8" fill="#2563EB"/>
+  <rect x="230" y="372" width="140.02" height="8" fill="#EA580C"/>
+  <text x="383.6" y="374" class="val">A:2.70% B:2.55%</text>
+  <text x="222" y="399" text-anchor="end" class="label">12  Electric Company</text>
+  <rect x="230" y="386" width="143.21" height="8" fill="#2563EB"/>
+  <rect x="230" y="396" width="143.66" height="8" fill="#EA580C"/>
+  <text x="378.7" y="398" class="val">A:2.60% B:2.61%</text>
+  <rect x="230" y="407" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="423" text-anchor="end" class="label">13  States Avenue</text>
+  <rect x="230" y="410" width="130.51" height="8" fill="#2563EB"/>
+  <rect x="230" y="420" width="118.96" height="8" fill="#EA580C"/>
+  <text x="365.5" y="422" class="val">A:2.37% B:2.16%</text>
+  <text x="222" y="447" text-anchor="end" class="label">14  Virginia Avenue</text>
+  <rect x="230" y="434" width="135.43" height="8" fill="#2563EB"/>
+  <rect x="230" y="444" width="133.25" height="8" fill="#EA580C"/>
+  <text x="370.4" y="446" class="val">A:2.46% B:2.42%</text>
+  <rect x="230" y="455" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="471" text-anchor="end" class="label">15  Pennsylvania Railroad</text>
+  <rect x="230" y="458" width="160.87" height="8" fill="#2563EB"/>
+  <rect x="230" y="468" width="144.20" height="8" fill="#EA580C"/>
+  <text x="395.9" y="470" class="val">A:2.92% B:2.62%</text>
+  <text x="222" y="495" text-anchor="end" class="label">16  St. James Place</text>
+  <rect x="230" y="482" width="153.58" height="8" fill="#2563EB"/>
+  <rect x="230" y="492" width="146.66" height="8" fill="#EA580C"/>
+  <text x="388.6" y="494" class="val">A:2.79% B:2.67%</text>
+  <rect x="230" y="503" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="519" text-anchor="end" class="label">17  Community Chest (2)</text>
+  <rect x="230" y="506" width="142.89" height="8" fill="#2563EB"/>
+  <rect x="230" y="516" width="124.86" height="8" fill="#EA580C"/>
+  <text x="377.9" y="518" class="val">A:2.60% B:2.27%</text>
+  <text x="222" y="543" text-anchor="end" class="label">18  Tennessee Avenue</text>
+  <rect x="230" y="530" width="161.33" height="8" fill="#2563EB"/>
+  <rect x="230" y="540" width="154.96" height="8" fill="#EA580C"/>
+  <text x="396.3" y="542" class="val">A:2.93% B:2.82%</text>
+  <rect x="230" y="551" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="567" text-anchor="end" class="label">19  New York Avenue</text>
+  <rect x="230" y="554" width="169.65" height="8" fill="#2563EB"/>
+  <rect x="230" y="564" width="153.42" height="8" fill="#EA580C"/>
+  <text x="404.6" y="566" class="val">A:3.08% B:2.79%</text>
+  <text x="222" y="591" text-anchor="end" class="label">20  Free Parking</text>
+  <rect x="230" y="578" width="158.79" height="8" fill="#2563EB"/>
+  <rect x="230" y="588" width="155.29" height="8" fill="#EA580C"/>
+  <text x="393.8" y="590" class="val">A:2.89% B:2.82%</text>
+  <rect x="230" y="599" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="615" text-anchor="end" class="label">21  Kentucky Avenue</text>
+  <rect x="230" y="602" width="156.33" height="8" fill="#2563EB"/>
+  <rect x="230" y="612" width="142.86" height="8" fill="#EA580C"/>
+  <text x="391.3" y="614" class="val">A:2.84% B:2.60%</text>
+  <text x="222" y="639" text-anchor="end" class="label">22  Chance (2)</text>
+  <rect x="230" y="626" width="57.18" height="8" fill="#2563EB"/>
+  <rect x="230" y="636" width="56.93" height="8" fill="#EA580C"/>
+  <text x="292.2" y="638" class="val">A:1.04% B:1.04%</text>
+  <rect x="230" y="647" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="663" text-anchor="end" class="label">23  Indiana Avenue</text>
+  <rect x="230" y="650" width="150.34" height="8" fill="#2563EB"/>
+  <rect x="230" y="660" width="140.69" height="8" fill="#EA580C"/>
+  <text x="385.3" y="662" class="val">A:2.73% B:2.56%</text>
+  <text x="222" y="687" text-anchor="end" class="label">24  Illinois Avenue</text>
+  <rect x="230" y="674" width="175.22" height="8" fill="#2563EB"/>
+  <rect x="230" y="684" width="164.03" height="8" fill="#EA580C"/>
+  <text x="410.2" y="686" class="val">A:3.19% B:2.98%</text>
+  <rect x="230" y="695" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="711" text-anchor="end" class="label">25  B. &amp; O. Railroad</text>
+  <rect x="230" y="698" width="168.66" height="8" fill="#2563EB"/>
+  <rect x="230" y="708" width="158.35" height="8" fill="#EA580C"/>
+  <text x="403.7" y="710" class="val">A:3.07% B:2.88%</text>
+  <text x="222" y="735" text-anchor="end" class="label">26  Atlantic Avenue</text>
+  <rect x="230" y="722" width="148.74" height="8" fill="#2563EB"/>
+  <rect x="230" y="732" width="139.21" height="8" fill="#EA580C"/>
+  <text x="383.7" y="734" class="val">A:2.70% B:2.53%</text>
+  <rect x="230" y="743" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="759" text-anchor="end" class="label">27  Ventnor Avenue</text>
+  <rect x="230" y="746" width="147.38" height="8" fill="#2563EB"/>
+  <rect x="230" y="756" width="137.94" height="8" fill="#EA580C"/>
+  <text x="382.4" y="758" class="val">A:2.68% B:2.51%</text>
+  <text x="222" y="783" text-anchor="end" class="label">28  Water Works</text>
+  <rect x="230" y="770" width="154.49" height="8" fill="#2563EB"/>
+  <rect x="230" y="780" width="145.02" height="8" fill="#EA580C"/>
+  <text x="389.5" y="782" class="val">A:2.81% B:2.64%</text>
+  <rect x="230" y="791" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="807" text-anchor="end" class="label">29  Marvin Gardens</text>
+  <rect x="230" y="794" width="142.18" height="8" fill="#2563EB"/>
+  <rect x="230" y="804" width="133.80" height="8" fill="#EA580C"/>
+  <text x="377.2" y="806" class="val">A:2.59% B:2.43%</text>
+  <text x="222" y="831" text-anchor="end" class="label">30  Go To Jail</text>
+  <rect x="230" y="818" width="0.00" height="8" fill="#2563EB"/>
+  <rect x="230" y="828" width="0.00" height="8" fill="#EA580C"/>
+  <text x="235.0" y="830" class="val">A:0.00% B:0.00%</text>
+  <rect x="230" y="839" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="855" text-anchor="end" class="label">31  Pacific Avenue</text>
+  <rect x="230" y="842" width="147.67" height="8" fill="#2563EB"/>
+  <rect x="230" y="852" width="138.04" height="8" fill="#EA580C"/>
+  <text x="382.7" y="854" class="val">A:2.68% B:2.51%</text>
+  <text x="222" y="879" text-anchor="end" class="label">32  North Carolina Avenue</text>
+  <rect x="230" y="866" width="144.57" height="8" fill="#2563EB"/>
+  <rect x="230" y="876" width="135.59" height="8" fill="#EA580C"/>
+  <text x="379.6" y="878" class="val">A:2.63% B:2.47%</text>
+  <rect x="230" y="887" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="903" text-anchor="end" class="label">33  Community Chest (3)</text>
+  <rect x="230" y="890" width="129.54" height="8" fill="#2563EB"/>
+  <rect x="230" y="900" width="121.75" height="8" fill="#EA580C"/>
+  <text x="364.5" y="902" class="val">A:2.36% B:2.21%</text>
+  <text x="222" y="927" text-anchor="end" class="label">34  Pennsylvania Avenue</text>
+  <rect x="230" y="914" width="137.63" height="8" fill="#2563EB"/>
+  <rect x="230" y="924" width="129.44" height="8" fill="#EA580C"/>
+  <text x="372.6" y="926" class="val">A:2.50% B:2.35%</text>
+  <rect x="230" y="935" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="951" text-anchor="end" class="label">35  Short Line</text>
+  <rect x="230" y="938" width="133.97" height="8" fill="#2563EB"/>
+  <rect x="230" y="948" width="125.68" height="8" fill="#EA580C"/>
+  <text x="369.0" y="950" class="val">A:2.44% B:2.29%</text>
+  <text x="222" y="975" text-anchor="end" class="label">36  Chance (3)</text>
+  <rect x="230" y="962" width="47.03" height="8" fill="#2563EB"/>
+  <rect x="230" y="972" width="44.15" height="8" fill="#EA580C"/>
+  <text x="282.0" y="974" class="val">A:0.86% B:0.80%</text>
+  <rect x="230" y="983" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="999" text-anchor="end" class="label">37  Park Place</text>
+  <rect x="230" y="986" width="120.30" height="8" fill="#2563EB"/>
+  <rect x="230" y="996" width="113.14" height="8" fill="#EA580C"/>
+  <text x="355.3" y="998" class="val">A:2.19% B:2.06%</text>
+  <text x="222" y="1023" text-anchor="end" class="label">38  Luxury Tax</text>
+  <rect x="230" y="1010" width="119.72" height="8" fill="#2563EB"/>
+  <rect x="230" y="1020" width="112.35" height="8" fill="#EA580C"/>
+  <text x="354.7" y="1022" class="val">A:2.18% B:2.04%</text>
+  <rect x="230" y="1031" width="660" height="24" fill="#F9FAFB"/>
+  <text x="222" y="1047" text-anchor="end" class="label">39  Boardwalk</text>
+  <rect x="230" y="1034" width="144.56" height="8" fill="#2563EB"/>
+  <rect x="230" y="1044" width="136.59" height="8" fill="#EA580C"/>
+  <text x="379.6" y="1046" class="val">A:2.63% B:2.48%</text>
+  <line x1="230" y1="95" x2="230" y2="1055" stroke="#9CA3AF" stroke-width="1.2"/>
+</svg>

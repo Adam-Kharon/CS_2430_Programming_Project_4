@@ -1,0 +1,105 @@
+================================================================================
+                    MONOPOLY SIMULATION – COMPARATIVE SUMMARY                   
+================================================================================
+
+1. TOP 5 MOST-LANDED-ON SQUARES (n = 1,000,000 across 10 independent runs)
+--------------------------------------------------------------------------------
+Strategy A (Immediate Exit):
+  Rank Square                   |    Norm % |  (cnt/n)% |   StdDev | In Top 5
+  #1   Jail / Just Visiting     |    6.230% |    7.393% |  0.0234% | 10/10 runs
+  #2   Illinois Avenue          |    3.186% |    3.780% |  0.0115% | 10/10 runs
+  #3   GO                       |    3.103% |    3.682% |  0.0129% | 10/10 runs
+  #4   New York Avenue          |    3.084% |    3.660% |  0.0159% | 10/10 runs
+  #5   B. & O. Railroad         |    3.067% |    3.639% |  0.0106% | 10/10 runs
+
+Strategy B (Try for Doubles):
+  Rank Square                   |    Norm % |  (cnt/n)% |   StdDev | In Top 5
+  #1   Jail / Just Visiting     |   11.935% |   13.972% |  0.0520% | 10/10 runs
+  #2   Illinois Avenue          |    2.982% |    3.491% |  0.0081% | 10/10 runs
+  #3   GO                       |    2.906% |    3.402% |  0.0104% | 10/10 runs
+  #4   B. & O. Railroad         |    2.879% |    3.370% |  0.0135% | 10/10 runs
+  #5   Free Parking             |    2.824% |    3.305% |  0.0080% | 6/10 runs
+
+2. CONVERGENCE ANALYSIS: STRATEGY A vs. STRATEGY B AT n = 1,000,000
+--------------------------------------------------------------------------------
+Within-strategy convergence (avg std dev across 40 squares, 10 runs):
+  - Strategy A: 0.3748% at n=1,000  |  0.0114% at n=1,000,000
+  - Strategy B: 0.4130% at n=1,000  |  0.0119% at n=1,000,000
+
+Between-strategy divergence at n = 1,000,000:
+  - Total Variation Distance (0.5 * sum |B - A|): 5.7130 percentage points
+  - Largest single-square shift: [10] Jail / Just Visiting (A: 6.230%, B: 11.935%, Diff: +5.705%)
+  - Conclusion: Strategy A and Strategy B DO NOT converge to the same distribution.
+    Staying in Jail to try for doubles (Strategy B) substantially raises the
+    landing share of Jail (index 10) because failed escape turns end on Jail,
+    while proportionally lowering nearly every other square on the board.
+
+3. 40-SQUARE COMPARISON AT n = 1,000,000 (10-RUN MEAN)
+--------------------------------------------------------------------------------
+Idx  Square Name              |   A Norm%  A (c/n)% |   B Norm%  B (c/n)% | B-A Norm
+--------------------------------------------------------------------------------
+00   GO                       |    3.103%    3.682% |    2.906%    3.402% |  -0.197%
+01   Mediterranean Avenue     |    2.131%    2.528% |    2.000%    2.341% |  -0.131%
+02   Community Chest (1)      |    1.880%    2.231% |    1.769%    2.071% |  -0.111%
+03   Baltic Avenue            |    2.167%    2.571% |    2.030%    2.377% |  -0.136%
+04   Income Tax               |    2.322%    2.756% |    2.187%    2.561% |  -0.135%
+05   Reading Railroad         |    2.971%    3.525% |    2.797%    3.274% |  -0.174%
+06   Oriental Avenue          |    2.260%    2.682% |    2.120%    2.482% |  -0.140%
+07   Chance (1)               |    0.857%    1.017% |    0.800%    0.936% |  -0.057%
+08   Vermont Avenue           |    2.321%    2.754% |    2.187%    2.561% |  -0.133%
+09   Connecticut Avenue       |    2.295%    2.723% |    2.162%    2.530% |  -0.134%
+10   Jail / Just Visiting     |    6.230%    7.393% |   11.935%   13.972% |  +5.705%
+11   St. Charles Place        |    2.703%    3.207% |    2.546%    2.980% |  -0.157%
+12   Electric Company         |    2.604%    3.090% |    2.612%    3.058% |  +0.008%
+13   States Avenue            |    2.373%    2.816% |    2.163%    2.532% |  -0.210%
+14   Virginia Avenue          |    2.462%    2.922% |    2.423%    2.836% |  -0.040%
+15   Pennsylvania Railroad    |    2.925%    3.471% |    2.622%    3.069% |  -0.303%
+16   St. James Place          |    2.792%    3.314% |    2.667%    3.122% |  -0.126%
+17   Community Chest (2)      |    2.598%    3.083% |    2.270%    2.657% |  -0.328%
+18   Tennessee Avenue         |    2.933%    3.481% |    2.817%    3.298% |  -0.116%
+19   New York Avenue          |    3.084%    3.660% |    2.789%    3.265% |  -0.295%
+20   Free Parking             |    2.887%    3.426% |    2.824%    3.305% |  -0.064%
+21   Kentucky Avenue          |    2.842%    3.373% |    2.598%    3.041% |  -0.245%
+22   Chance (2)               |    1.040%    1.234% |    1.035%    1.212% |  -0.005%
+23   Indiana Avenue           |    2.733%    3.244% |    2.558%    2.995% |  -0.175%
+24   Illinois Avenue          |    3.186%    3.780% |    2.982%    3.491% |  -0.203%
+25   B. & O. Railroad         |    3.067%    3.639% |    2.879%    3.370% |  -0.188%
+26   Atlantic Avenue          |    2.704%    3.209% |    2.531%    2.963% |  -0.173%
+27   Ventnor Avenue           |    2.680%    3.180% |    2.508%    2.936% |  -0.172%
+28   Water Works              |    2.809%    3.333% |    2.637%    3.087% |  -0.172%
+29   Marvin Gardens           |    2.585%    3.068% |    2.433%    2.848% |  -0.152%
+30   Go To Jail               |    0.000%    0.000% |    0.000%    0.000% |  +0.000%
+31   Pacific Avenue           |    2.685%    3.186% |    2.510%    2.938% |  -0.175%
+32   North Carolina Avenue    |    2.629%    3.119% |    2.465%    2.886% |  -0.163%
+33   Community Chest (3)      |    2.355%    2.795% |    2.214%    2.591% |  -0.142%
+34   Pennsylvania Avenue      |    2.502%    2.969% |    2.353%    2.755% |  -0.149%
+35   Short Line               |    2.436%    2.890% |    2.285%    2.675% |  -0.151%
+36   Chance (3)               |    0.855%    1.015% |    0.803%    0.940% |  -0.052%
+37   Park Place               |    2.187%    2.596% |    2.057%    2.408% |  -0.130%
+38   Luxury Tax               |    2.177%    2.583% |    2.043%    2.391% |  -0.134%
+39   Boardwalk                |    2.628%    3.119% |    2.483%    2.907% |  -0.145%
+
+4. ANOMALY CHECKS (ALL 80 DATASETS)
+--------------------------------------------------------------------------------
+  - Go To Jail (index 30) final landings : 0 (Expected: 0) : PASS
+  - Max consecutive Jail rolls (Strat A) : 0 (Expected: 0) : PASS
+  - Max consecutive Jail rolls (Strat B) : 3 (Expected: <= 3) : PASS
+  - Max chained card depth observed      : 1 (Expected: <= 2, Chance 36 -> CC 33) : PASS
+  - Deck card conservation (16 cards)    : PASS
+  - Max normalized probability sum error : 0.00000000% : PASS
+
+5. CROSS-VALIDATION VS. PUBLISHED DISTRIBUTION (STRATEGY A)
+   Source: Truman Collins, "Probabilities in the Game of Monopoly" (Short Stay)
+--------------------------------------------------------------------------------
+Idx  Square Name              | Simulated% | Published% | Diff (S-P)
+--------------------------------------------------------------------------------
+10   Jail / Just Visiting     |     6.230% |     5.890% |    +0.340%
+24   Illinois Avenue          |     3.186% |     3.180% |    +0.006%
+00   GO                       |     3.103% |     3.090% |    +0.013%
+25   B. & O. Railroad         |     3.067% |     3.070% |    -0.003%
+19   New York Avenue          |     3.084% |     3.090% |    -0.006%
+05   Reading Railroad         |     2.971% |     2.960% |    +0.011%
+18   Tennessee Avenue         |     2.933% |     2.940% |    -0.007%
+20   Free Parking             |     2.887% |     2.880% |    +0.007%
+39   Boardwalk                |     2.628% |     2.630% |    -0.002%
+01   Mediterranean Avenue     |     2.131% |     2.130% |    +0.001%
