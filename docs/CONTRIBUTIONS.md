@@ -13,11 +13,9 @@
 | ID | Task | Owner | Target/Due Date | Status (NS/IP/D) | Evidence Link / Pointer | Notes / Dependencies |
 | :---: | ----- | :---: | :---: | :---: | :---: | ----- |
 | 1 | Create repository \+ baseline README/run steps | Adam | November 20th | IP |  |  |
-| 2 | Draft scope document in /docs | Danielle | November 21th | D | Commit #f8e4790
- |  |
+| 2 | Draft scope document in /docs | Danielle | November 21th | D | Commit #f8e4790|  |
 | 3 | Draft UML diagram in /docs | Adam | November 29th |  |  |  |
-| 4 | Draft DesignNotes.md /docs | Danielle | November 29th | D | Commit #483e916
-  |  |
+| 4 | Draft DesignNotes.md /docs | Danielle | November 29th | D | Commit #483e916|  |
 | 5 | Define verification plan (tests \+ edge cases) | Mustafa |  |  |  |  |
 | 6 | Implement core data structures and parsing | Adam | November 29th |  |  |  |
 | 7 | Implement edge-case tests \+ expected outputs | Mustafa |  |  |  |  |
