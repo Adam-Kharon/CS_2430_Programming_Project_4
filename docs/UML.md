@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     direction TB
 
@@ -194,3 +195,4 @@ classDiagram
     SimulationSnapshot --> JailStrategy : records
     ReportGenerator ..> SimulationSnapshot : analyzes
     ReportGenerator ..> Board : reads square names
+```
