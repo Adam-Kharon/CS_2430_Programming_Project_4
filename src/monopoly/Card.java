@@ -3,7 +3,7 @@ package monopoly;
 /**
  * Represents a single Chance or Community Chest card.
  * @Team_Name Team-2
- * @Team_Members Adam-Sarraj, Danielle-Major, Mustafa-Alrubaye
+ * @Team_Members Adam-Sarraj, Danielle-Major, Mustafa-Alrubaye.
  * @Course_And_Section CS 2430 / 001
  * @Project_Name Programming Project 4, Capstone - Fall 2026
  * @author Adam-Sarraj
