@@ -1,5 +1,5 @@
 # CS_2430_Programming_Project_4
-INSERT_PROJECT_DESCRIPTION
+This project analyses a series of simulations of the classic Monopoly board game, abiding mostly by the 2018 U.S. standard rule set. This analysis answers and provides evidence for the project specified questions of probability, such as: "Which squares are landed on the most?" and "How do different 'get out of jail' strategies affect long-run landing probabilities?".
 
 ## Prerequisites
 
