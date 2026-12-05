@@ -34,7 +34,7 @@ This project analyses a series of simulations of the classic Monopoly board game
   - Confirms roles and contributions
 
 ### docs/DesignNotes.md
-  - Displays the principle classes along with their relationship.
+  - An elaboration on the process of composing the various src classes.
 
 ### docs/Scope_ProjectRequirements.md
   - Documents project requirements
