@@ -20,31 +20,92 @@ INSERT_PROJECT_DESCRIPTION
    * File -> Import -> General -> Existing Projects into Workspace.
    * Select the zip file or root directory of cloned repo.
 
-3. **Navigate to the src folder**
+3. **Navigate to the CS_2430_Progamming_Project_4 folder**
 
-4. **Navigate to the project3 folder**
+4. **Navigate to the src folder**
 
-5. **Run MainSkeleton.java and view the console**
+5. **Run Main.java and view the console**
+
+6. **Navigate to the output folder for additional information**
 
 # Project Structure:
 
-### src/INSERT_MAIN_CLASS_NAME.java
-  - INSERT_SHORT_CLASS_DESCRIPTION
+### docs/CONTRIBUTIONS.md
+  - Confirms roles and contributions
 
-### test/INSERT_MAIN_TEST_CLASS_NAME.java
-  - INSERT_SHORT_TEST_CLASS_DESCRIPTION
+### docs/DesignNotes.md
+  - Displays the principle classes along with their relationship.
+
+### docs/Scope_ProjectRequirements.md
+  - Documents project requirements
 
 ### docs/UML.md
-  - Displays the principle and testing classes along with their relationship.
+  - Displays the principle classes along with their relationships.
 
 ### docs/proj_4_plan.md
   - Records roles, tasks, deadlines, and progress.
 
-### docs/Scope.md
-  - Documents project requirements
+### output/datasets
+  - A comprehensive collection of every strategy A and B simulation dataset.
 
-### docs/verification_plan.md
-  - Contains verification plan and results of the tests
+### output/StrategyA_aggregated.csv
+  - An aggregation of statistically significant values from all strategy A simulations.
 
-### docs/CONTRIBUTIONS.md
-  - Confirms roles and contributions
+### output/StrategyB_aggregated.csv
+  - An aggregation of statistically significant values from all strategy B simulations.
+
+### output/report_summary.txt
+  - Instance of console output from Main.java
+
+### output/strategy_comparison_chart.svg
+  - Bar graph visualization of simulated square landing probabilities.
+
+### src/Board.java
+  - Initializes the 40 squares that compose the monopoly board.
+  - Contains methods for board relevant information collection.
+
+### src/Card.java
+  - Models basic data and functionality of the every monopoly card.
+
+### src/CardAction.java
+  - Defines the effects the various monopoly cards can trigger as enums.
+
+### src/CardDeck.java
+  - Composes and initializes the various cards into specific groups.
+  - Contains methods for deck related functions.
+
+### src/DeckType.java
+  - Defines the two kinds of monopoly decks as enums.
+
+### src/Dice.java
+  - Simulates the rolling of six sided dice.
+  - Contains methods for dice relevant information collection.
+
+### src/JailStrategy.java
+  - Defines the two relevant strategies as enums.
+  - Contains methods to retrieve labels associated with each enum.
+
+### src/Main.java
+  - Operator for the Main method.
+
+### src/MonopolySimulator.java
+  - Simulates the monopoly game with turn structure.
+
+### src/Player.java
+  - Composes the player's functionality and retains its relevant data.
+
+### src/ReportGenerator.java
+  - Composes, prints, and exports simulation results and other relevant report data.
+
+### src/SimulationSnapshot.java
+  - Retains the results of simulations.
+  - Contains methods for simulation information collection.
+
+### src/Square.java
+  - Models basic data and functionality of the every monopoly tile.
+
+### src/SquareType.java
+  - Defines the various kinds of monopoly tiles as enums.
+
+### src/TestingMonopoly.java
+  - JUnit tests for the src classes.
