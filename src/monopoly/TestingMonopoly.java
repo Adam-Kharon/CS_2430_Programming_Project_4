@@ -13,13 +13,18 @@ import java.util.Random;
  */
 
 public class TestingMonopoly {
-
+/*
+checking for do we have the 40 squares on the board
+ */
     @Test
     public void testSize()
     {
         Board board = new Board();
         assertEquals(40, board.getSquares().size());
     }
+    /*
+    checking for the name of each square on the board
+     */
     @Test
     public void testEachSquare(){
         Board board = new Board();
@@ -64,15 +69,18 @@ public class TestingMonopoly {
         assertEquals("Luxury Tax", board.getSquare(38).getName());
         assertEquals("Boardwalk", board.getSquare(39).getName());
     }
+    /*
+    checking for the nearest railroad to each square
+     */
     @Test
     public void testNextRailroad(){
         Board board = new Board();
         assertEquals(5, board.findNearestRailroad(0));
-        assertEquals(5, board.findNearestRailroad(1));
-        assertEquals(5, board.findNearestRailroad(2));
-        assertEquals(5, board.findNearestRailroad(3));
-        assertEquals(5, board.findNearestRailroad(4));
+        assertEquals(15, board.findNearestRailroad(10));
+        assertEquals(25, board.findNearestRailroad(20));
+        assertEquals(35, board.findNearestRailroad(30));
     }
+
     @Test
     public void testLandings(){
         Board board = new Board();
@@ -98,6 +106,9 @@ public class TestingMonopoly {
         assertNotNull(deck.drawCard());
         assertEquals(13, deck.getTotalCardsInDeck());
     }
+    /*
+    teasting if the dice work correctly or not
+     */
     @Test
     public void testDice(){
         Dice dice = new Dice(new Random(1));
@@ -108,6 +119,9 @@ public class TestingMonopoly {
 
         }
     }
+    /*
+    testing if the player is moving forward and backward
+     */
     @Test
     public void testPlayerMovements(){
         Player player = new Player();
@@ -117,6 +131,9 @@ public class TestingMonopoly {
         player.moveBackward(2, 40);
         assertEquals(13, player.getPosition());
     }
+    /*
+    testing if the player is in jail or not also testing if you can leave jail or not
+     */
     @Test
     public void testGoToJailAndLeaveJail(){
         Player player = new Player();
@@ -127,11 +144,17 @@ public class TestingMonopoly {
 
 
     }
+    /*
+    testing the jail strategies A and B and if they work correctly or not
+     */
     @Test
     public void testJailStrategy(){
         assertEquals("Strategy A (Immediate Exit)", JailStrategy.STRATEGY_A_IMMEDIATE_EXIT.getDisplayName());
         assertEquals("Strategy B (Try for Doubles)", JailStrategy.STRATEGY_B_TRY_FOR_DOUBLES.getDisplayName());
     }
+    /*
+    testing the card actions and if they work
+     */
     @Test
     public void testCardAction(){
         assertEquals("MOVE_TO_SQUARE", CardAction.MOVE_TO_SQUARE.name());
@@ -144,6 +167,9 @@ public class TestingMonopoly {
 
 
     }
+    /*
+    testing the strategy A simulation
+     */
     @Test
     public void testSimA(){
         int[] milestones = {1000};
@@ -153,6 +179,9 @@ public class TestingMonopoly {
         assertEquals(0, snapshot.getMaxJailTurnsObserved());
         assertTrue(snapshot.isDeckConserved());
     }
+    /*
+    testing the strategy B simulation
+     */
     @Test
     public void testSimB(){
         int[] milestones = {1000};
