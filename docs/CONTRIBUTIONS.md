@@ -21,4 +21,4 @@
 | 7 | Implement edge-case tests \+ expected outputs | Mustafa | December 6th | D | Commit abe09c9 | - |
 | 8 | Checkpoint package: update plan \+ docs \+ invite verification | Team | November 29th | D | Checkpoint Submission | - |
 | 9 | Report draft (problem/design/verification/results) | Danielle | December 6th | D | Final Submission | - |
-| 10 | Final polish: run instructions \+ release tag | Team | December 6th |  | Final Submission | Before Submission |
+| 10 | Final polish: run instructions \+ release tag | Team | December 6th | D | Final Submission | Before Submission |
