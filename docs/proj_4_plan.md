@@ -35,8 +35,8 @@ Reminder\* Update at least twice per project; for each “Done” task, include 
 | Skeleton running | November 29th | Adam | sample I/O runs. | D | Commit 32c7ef9 |
 | Core implementation complete | November 29th | Adam | All required features implemented; compiles/runs end-to-end. | D | Commit 32c7ef9 |
 | Verification complete | December 6th | Mustafa | Test suite covers edge cases; expected vs actual documented. | D | Commit abe09c9 |
-| Report/video draft complete | December 6th | Danielle | Draft report sections complete; video outline \+ script notes. |  | Final Submission |
-| Final integration \+ submission | December 6th | Team | All deliverables finalized; tags release; submission package ready. |  | Final Submission |
+| Report/video draft complete | December 6th | Danielle | Draft report sections complete; video outline \+ script notes. | D | Final Submission |
+| Final integration \+ submission | December 6th | Team | All deliverables finalized; tags release; submission package ready. | D | Final Submission |
 
 ## 5\) Task Backlog (Assignments \+ Status)
 
@@ -51,7 +51,7 @@ Reminder\* Update at least twice per project; for each “Done” task, include 
 | 7 | Implement edge-case tests \+ expected outputs | Mustafa | December 6th | D | Commit abe09c9 | - |
 | 8 | Checkpoint package: update plan \+ docs \+ invite verification | Team | November 29th | D | Checkpoint Submission | - |
 | 9 | Report draft (problem/design/verification/results) | Danielle | December 6th | D | Final Submission | - |
-| 10 | Final polish: run instructions \+ release tag | Team | December 6th |  | Final Submission | Before Submission |
+| 10 | Final polish: run instructions \+ release tag | Team | December 6th | D | Final Submission | Before Submission |
 
 ## 6\) Risks / Blockers
 
